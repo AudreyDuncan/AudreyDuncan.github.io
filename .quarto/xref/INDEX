@@ -1,0 +1,26 @@
+{
+  "about.qmd": {
+    "about.html": "26561eff"
+  },
+  "index.qmd": {
+    "index.html": "02a19159"
+  },
+  "posts/cm2/whatsInMyFridge.qmd": {
+    "whatsInMyFridge.html": "b800fdbd"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "0f3f1617"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "823c7044"
+  },
+  "projects.qmd": {
+    "projects.html": "72bb0266"
+  },
+  "resume.qmd": {
+    "resume.html": "36401353"
+  },
+  "posts/cm2/whats-in-my-fridge.qmd": {
+    "whats-in-my-fridge.html": "cc2892ba"
+  }
+}

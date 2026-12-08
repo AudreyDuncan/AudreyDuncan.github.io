@@ -1,0 +1,16 @@
+---
+title: "Audrey Duncan"
+image: newprof.png
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/AudreyDuncan
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/audrey-duncan-b231a23a6/
+    - icon: inboxes
+      text: Contact
+      href: mailto:ad142@uark.edu
+---
