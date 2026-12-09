@@ -11,42 +11,42 @@
     "href": "posts/cm2/whats-in-my-fridge.html",
     "title": "Whats in My Fridge?",
     "section": "",
-    "text": "This project explores What’s In My Fridge."
+    "text": "This project explores What’s In My Fridge?."
   },
   {
     "objectID": "posts/cm2/whats-in-my-fridge.html#project-overview",
     "href": "posts/cm2/whats-in-my-fridge.html#project-overview",
     "title": "Whats in My Fridge?",
     "section": "",
-    "text": "This project explores What’s In My Fridge."
+    "text": "This project explores What’s In My Fridge?."
   },
   {
     "objectID": "posts/cm2/whats-in-my-fridge.html#project-image",
     "href": "posts/cm2/whats-in-my-fridge.html#project-image",
     "title": "Whats in My Fridge?",
     "section": "Project Image",
-    "text": "Project Image\n\n\n\nWhats In My Fridge Project"
+    "text": "Project Image\n\n\n\nWhats In My Fridge? Project"
   },
   {
-    "objectID": "posts/cm2/whats-in-my-fridge.html#contributors",
-    "href": "posts/cm2/whats-in-my-fridge.html#contributors",
+    "objectID": "posts/cm2/whats-in-my-fridge.html#team-members",
+    "href": "posts/cm2/whats-in-my-fridge.html#team-members",
     "title": "Whats in My Fridge?",
-    "section": "Contributors",
-    "text": "Contributors\n\nAudrey Duncan\nFaizah Majid\nClaire Thompson"
+    "section": "Team Members",
+    "text": "Team Members\n\nAudrey Duncan\nFaizah Majid\nClaire Thompson"
   },
   {
     "objectID": "posts/cm2/whats-in-my-fridge.html#project-summary-skills-used",
     "href": "posts/cm2/whats-in-my-fridge.html#project-summary-skills-used",
     "title": "Whats in My Fridge?",
     "section": "Project Summary & Skills Used",
-    "text": "Project Summary & Skills Used\nWhat’s in My Fridge? is a meal planning application that helps users plan meals for an entire week based on their food preferences and nutrition goals. Users can choose cuisines, diets, and food intolerances, along with daily calorie and protein goals. The application then finds recipes and creates a seven-day meal plan.\nOur team used Java 21, the Spoonacular API, Google OR-Tools, Jackson, and Vaadin to build the application.\n\nTeam Members\n\nAudrey Duncan\nClaire Thompson\nFaizah Majid\n\n\n\nIndustrial Engineering Connection\nThis project connects to Industrial Engineering because it uses optimization to make meal planning more efficient. The program considers different constraints, such as calories, protein, and food preferences, to create a meal plan that meets the user’s needs.\n\n\nSkills We Used\n\nJava and object-oriented programming\nWorking with APIs and JSON data\nUsing the Spoonacular recipe API\nOptimization with Google OR-Tools\nBuilding pages and interfaces with Vaadin\nLearning about database design with MySQL\nWorking together and using GitHub"
+    "text": "Project Summary & Skills Used\nWhat’s in My Fridge? is a meal planning application that helps users plan meals for an entire week based on their food preferences and nutrition goals. Users can choose cuisines, diets, and food intolerances, along with daily calorie and protein goals. The application then finds recipes and creates a seven-day meal plan.\nOur team used the Spoonacular API, Google OR-Tools, and Vaadin to build the application.\n\nIndustrial Engineering Connection\nThis project connects to Industrial Engineering because it uses optimization to make meal planning more efficient. The program considers different constraints, such as calories, protein, and food preferences, to create a meal plan that meets the user’s needs.\n\n\nSkills We Used\n\nJava & Object-Oriented Programming: Used Java to build the application and organize its different components.\nAPI Integration: Connected our application to the Spoonacular API to retrieve recipe information and work with outside data.\nJSON & Data Processing: Used Jackson to parse API responses and make the recipe information usable within our program.\nOptimization & Modeling: Used Google OR-Tools to create a seven-day meal plan while considering calorie, protein, and recipe constraints.\nUser Interface Development: Used Vaadin to build the application pages and create an interface that users could navigate.\nDatabase Concepts: Explored MySQL and learned how information could be structured, stored, and retrieved through a database.\nTesting & Debugging: Tested different searches and outputs to identify issues and improve how the application worked."
   },
   {
     "objectID": "posts/cm2/whats-in-my-fridge.html#project-development-process",
     "href": "posts/cm2/whats-in-my-fridge.html#project-development-process",
     "title": "Whats in My Fridge?",
     "section": "Project Development Process",
-    "text": "Project Development Process\nAt the beginning of the project, our goal was to create an application that could help people use the food they already had and make meal planning easier.\nDuring development, we explored using a MySQL database called SmartPantry. We worked on setting it up, but our final application ended up getting recipes directly from the Spoonacular API instead. This allowed us to pull each recipe with the images, instructions, and information without having to store the data of each search.\nWe built the application with three main pages: Preferences, Meal Plan, and Shopping List. One of our biggest challenges was getting all the different parts of the program to work together. We had to connect the recipe API, the Java code, and the optimization model so that the meal plan would follow the user’s preferences and nutrition goals.\nWe also worked on making the shopping list easier to use by combining duplicate ingredients and adjusting ingredient amounts based on the number of people. As the project developed, our original idea changed into a meal planning application that could create a full week of meals."
+    "text": "Project Development Process\nAt the beginning of the project, our goal was to create an application that could help people use the food they already had and make meal planning easier.\nDuring development, we explored using a MySQL database called SmartPantry. We worked on setting it up, but our final application ended up getting recipes directly from the Spoonacular API instead. This allowed us to pull each recipe with the images, instructions, and information without having to store the data of each search.\nWe built the application with three main pages: Preferences, Meal Plan, and Shopping List. One of our biggest challenges was getting all the different parts of the program to work together. We had to connect the recipe API, the Java code, and the optimization model so that the meal plan would follow the user’s preferences and nutrition goals.\nWe also worked on making the shopping list easier to use by combining duplicate ingredients and adjusting ingredient amounts based on the number of people. As the project developed, our original idea changed into a meal planning application that could create a full week of meals fit for any user."
   },
   {
     "objectID": "posts/cm2/whats-in-my-fridge.html#key-features-highlights",
@@ -54,6 +54,13 @@
     "title": "Whats in My Fridge?",
     "section": "Key Features & Highlights",
     "text": "Key Features & Highlights\n\nRecipe Search\nThe application uses the Spoonacular API to find recipes based on the user’s selected preferences, diet, and food intolerances.\n\n\nSeven-Day Meal Plan\nOne of the main features is the ability to create a meal plan for seven days. The optimizer selects meals while considering calorie and protein goals. It also tries to avoid repeating the same recipes to avoid having the same meal for both lunch and dinner or even multiple times a week.\n\n\nSwapping Meals\nUsers can swap meals in their plan if they want something different. This gives them more flexibility instead of having to use the exact plan that was first created. If they choose to swap a meal, they will see that recipes are sorted by health score. Totals in red would put the day outside of their preferred calorie or protein limits if they choose that recipe to swap.\n\n\nShopping List\nThe application creates a shopping list from the selected meals. It combines duplicate ingredients, adjusts amounts based on the number of people, and lets users check off ingredients they already have so they don’t buy any unnecessary ingredients.\n\n\nThree Main Pages\nThe application has three main pages:\n\nPreferences: Users enter their food preferences and nutrition goals.\nMeal Plan: Users view their generated weekly meal plan.\nShopping List: Users see the ingredients needed for their meals."
+  },
+  {
+    "objectID": "posts/cm2/whats-in-my-fridge.html#project-images",
+    "href": "posts/cm2/whats-in-my-fridge.html#project-images",
+    "title": "Whats in My Fridge?",
+    "section": "Project Images",
+    "text": "Project Images\n\nPage 1\n\n\n\nPage 1 User Interface (UI)\n\n\n\n\nPage 1 Results\n\n\n\nPage 1 UI results after search is ran through Spoonacular API\n\n\n\n\nPage 2\n\n\n\nPage 2 UI where the user can swap meals\n\n\n\n\nPage 3\n\n\n\nPage 3 UI where the user adds in the ingredients they already have in their fridge and can copy their new grocery list"
   },
   {
     "objectID": "posts/cm2/whats-in-my-fridge.html#individual-reflection",

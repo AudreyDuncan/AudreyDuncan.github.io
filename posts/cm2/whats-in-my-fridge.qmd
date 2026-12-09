@@ -10,13 +10,13 @@ image: "fridge.jpeg"
 
 ## Project Overview
 
-This project explores What's In My Fridge.
+This project explores What's In My Fridge?.
 
 ## Project Image
 
-![Whats In My Fridge Project](fridge.jpeg)
+![Whats In My Fridge? Project](fridge.jpeg)
 
-## Contributors
+## Team Members
 
 - Audrey Duncan
 - Faizah Majid
@@ -28,13 +28,8 @@ This project explores What's In My Fridge.
 
 What's in My Fridge? is a meal planning application that helps users plan meals for an entire week based on their food preferences and nutrition goals. Users can choose cuisines, diets, and food intolerances, along with daily calorie and protein goals. The application then finds recipes and creates a seven-day meal plan.
 
-Our team used Java 21, the Spoonacular API, Google OR-Tools, Jackson, and Vaadin to build the application.
+Our team used the Spoonacular API, Google OR-Tools, and Vaadin to build the application.
 
-### Team Members
-
-- Audrey Duncan
-- Claire Thompson
-- Faizah Majid
 
 ### Industrial Engineering Connection
 
@@ -42,13 +37,20 @@ This project connects to Industrial Engineering because it uses optimization to 
 
 ### Skills We Used
 
-- Java and object-oriented programming
-- Working with APIs and JSON data
-- Using the Spoonacular recipe API
-- Optimization with Google OR-Tools
-- Building pages and interfaces with Vaadin
-- Learning about database design with MySQL
-- Working together and using GitHub
+- Java & Object-Oriented Programming: Used Java to build the application and organize its different components.
+
+- API Integration: Connected our application to the Spoonacular API to retrieve recipe information and work with outside data.
+
+- JSON & Data Processing: Used Jackson to parse API responses and make the recipe information usable within our program.
+
+- Optimization & Modeling: Used Google OR-Tools to create a seven-day meal plan while considering calorie, protein, and recipe constraints.
+
+- User Interface Development: Used Vaadin to build the application pages and create an interface that users could navigate.
+
+- Database Concepts: Explored MySQL and learned how information could be structured, stored, and retrieved through a database.
+
+- Testing & Debugging: Tested different searches and outputs to identify issues and improve how the application worked.
+
 
 ## Project Development Process
 
@@ -58,7 +60,7 @@ During development, we explored using a MySQL database called SmartPantry. We wo
 
 We built the application with three main pages: Preferences, Meal Plan, and Shopping List. One of our biggest challenges was getting all the different parts of the program to work together. We had to connect the recipe API, the Java code, and the optimization model so that the meal plan would follow the user's preferences and nutrition goals.
 
-We also worked on making the shopping list easier to use by combining duplicate ingredients and adjusting ingredient amounts based on the number of people. As the project developed, our original idea changed into a meal planning application that could create a full week of meals.
+We also worked on making the shopping list easier to use by combining duplicate ingredients and adjusting ingredient amounts based on the number of people. As the project developed, our original idea changed into a meal planning application that could create a full week of meals fit for any user.
 
 ## Key Features & Highlights
 
@@ -85,6 +87,24 @@ The application has three main pages:
 - Preferences: Users enter their food preferences and nutrition goals.
 - Meal Plan: Users view their generated weekly meal plan.
 - Shopping List: Users see the ingredients needed for their meals.
+
+## Project Images
+
+### Page 1
+
+![Page 1 User Interface (UI)](page1.png)
+
+### Page 1 Results
+
+![Page 1 UI results after search is ran through Spoonacular API](page1r.png)
+
+### Page 2 
+
+![Page 2 UI where the user can swap meals](page2.png)
+
+### Page 3
+
+![Page 3 UI where the user adds in the ingredients they already have in their fridge and can copy their new grocery list](page3.png)
 
 ## Individual Reflection
 
