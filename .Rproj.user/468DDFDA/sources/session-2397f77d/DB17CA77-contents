@@ -1,5 +1,5 @@
 ---
-title: "Whats In My Fridge"
+title: "Whats in My Fridge?"
 author: 
   - "Audrey Duncan"
   - "Claire Thompson"
@@ -23,3 +23,73 @@ This project explores What's In My Fridge.
 - Claire Thompson
 
 ---
+
+## Project Summary & Skills Used
+
+What's in My Fridge? is a meal planning application that helps users plan meals for an entire week based on their food preferences and nutrition goals. Users can choose cuisines, diets, and food intolerances, along with daily calorie and protein goals. The application then finds recipes and creates a seven-day meal plan.
+
+Our team used Java 21, the Spoonacular API, Google OR-Tools, Jackson, and Vaadin to build the application.
+
+### Team Members
+
+- Audrey Duncan
+- Claire Thompson
+- Faizah Majid
+
+### Industrial Engineering Connection
+
+This project connects to Industrial Engineering because it uses optimization to make meal planning more efficient. The program considers different constraints, such as calories, protein, and food preferences, to create a meal plan that meets the user's needs.
+
+### Skills We Used
+
+- Java and object-oriented programming
+- Working with APIs and JSON data
+- Using the Spoonacular recipe API
+- Optimization with Google OR-Tools
+- Building pages and interfaces with Vaadin
+- Learning about database design with MySQL
+- Working together and using GitHub
+
+## Project Development Process
+
+At the beginning of the project, our goal was to create an application that could help people use the food they already had and make meal planning easier.
+
+During development, we explored using a MySQL database called SmartPantry. We worked on setting it up, but our final application ended up getting recipes directly from the Spoonacular API instead. This allowed us to pull each recipe with the images, instructions, and information without having to store the data of each search.
+
+We built the application with three main pages: Preferences, Meal Plan, and Shopping List. One of our biggest challenges was getting all the different parts of the program to work together. We had to connect the recipe API, the Java code, and the optimization model so that the meal plan would follow the user's preferences and nutrition goals.
+
+We also worked on making the shopping list easier to use by combining duplicate ingredients and adjusting ingredient amounts based on the number of people. As the project developed, our original idea changed into a meal planning application that could create a full week of meals.
+
+## Key Features & Highlights
+
+### Recipe Search
+
+The application uses the Spoonacular API to find recipes based on the user's selected preferences, diet, and food intolerances.
+
+### Seven-Day Meal Plan
+
+One of the main features is the ability to create a meal plan for seven days. The optimizer selects meals while considering calorie and protein goals. It also tries to avoid repeating the same recipes to avoid having the same meal for both lunch and dinner or even multiple times a week.
+
+### Swapping Meals
+
+Users can swap meals in their plan if they want something different. This gives them more flexibility instead of having to use the exact plan that was first created. If they choose to swap a meal, they will see that recipes are sorted by health score. Totals in red would put the day outside of their preferred calorie or protein limits if they choose that recipe to swap.
+
+### Shopping List
+
+The application creates a shopping list from the selected meals. It combines duplicate ingredients, adjusts amounts based on the number of people, and lets users check off ingredients they already have so they don't buy any unnecessary ingredients.
+
+### Three Main Pages
+
+The application has three main pages:
+
+- Preferences: Users enter their food preferences and nutrition goals.
+- Meal Plan: Users view their generated weekly meal plan.
+- Shopping List: Users see the ingredients needed for their meals.
+
+## Individual Reflection
+
+Working on What's in My Fridge? broadened my understanding of what happens behind the scenes of real-world applications. Previously, most of the data I had worked with came from files, so this project took a very different approach by using an API as our data source. Learning how APIs work and exploring their different possibilities was really interesting to me.
+
+During development, my team explored the possibility of storing data using a database called SmartPantry. Through this process, I learned how the database would organize and store information, and I created our initial Vaadin pages around that setup. However, as we worked through the constraints for our optimization model, we realized we did not need as many searches as we had originally expected. We decided it would be more efficient to run the API directly rather than rely on stored search queries. As we finalized the optimization model, I went through the Vaadin pages line by line, testing different searches to identify any issues with the search queries or outputs. This helped me realize how important it is to think about how someone will actually use an application and how each page connects to the rest of the program in a way that makes navigation easy to understand. This experience also gave me a better foundation for working on our initial user guide and making sure users would be able to follow the application.
+
+Overall, this project taught me a lot about teamwork, problem-solving, and being flexible when things do not go as planned. Although we had to adjust our project from its original scope, I am very pleased with what our team created and the results we were able to produce. Most importantly, this project helped me better understand how to make my code more user-friendly and consider the experience of the person using what I build.

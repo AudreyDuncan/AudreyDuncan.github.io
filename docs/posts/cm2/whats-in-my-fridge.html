@@ -11,7 +11,7 @@
 <meta name="author" content="Faizah Majid">
 <meta name="dcterms.date" content="2026-12-08">
 
-<title>Whats In My Fridge – Audrey Duncan</title>
+<title>Whats in My Fridge? – Audrey Duncan</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -119,7 +119,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">Whats In My Fridge</h1>
+      <h1 class="title">Whats in My Fridge?</h1>
                       </div>
   </div>
     
@@ -178,6 +178,76 @@ ul.task-list li input[type="checkbox"] {
 <li>Claire Thompson</li>
 </ul>
 <hr>
+</section>
+<section id="project-summary-skills-used" class="level2">
+<h2 class="anchored" data-anchor-id="project-summary-skills-used">Project Summary &amp; Skills Used</h2>
+<p>What’s in My Fridge? is a meal planning application that helps users plan meals for an entire week based on their food preferences and nutrition goals. Users can choose cuisines, diets, and food intolerances, along with daily calorie and protein goals. The application then finds recipes and creates a seven-day meal plan.</p>
+<p>Our team used Java 21, the Spoonacular API, Google OR-Tools, Jackson, and Vaadin to build the application.</p>
+<section id="team-members" class="level3">
+<h3 class="anchored" data-anchor-id="team-members">Team Members</h3>
+<ul>
+<li>Audrey Duncan</li>
+<li>Claire Thompson</li>
+<li>Faizah Majid</li>
+</ul>
+</section>
+<section id="industrial-engineering-connection" class="level3">
+<h3 class="anchored" data-anchor-id="industrial-engineering-connection">Industrial Engineering Connection</h3>
+<p>This project connects to Industrial Engineering because it uses optimization to make meal planning more efficient. The program considers different constraints, such as calories, protein, and food preferences, to create a meal plan that meets the user’s needs.</p>
+</section>
+<section id="skills-we-used" class="level3">
+<h3 class="anchored" data-anchor-id="skills-we-used">Skills We Used</h3>
+<ul>
+<li>Java and object-oriented programming</li>
+<li>Working with APIs and JSON data</li>
+<li>Using the Spoonacular recipe API</li>
+<li>Optimization with Google OR-Tools</li>
+<li>Building pages and interfaces with Vaadin</li>
+<li>Learning about database design with MySQL</li>
+<li>Working together and using GitHub</li>
+</ul>
+</section>
+</section>
+<section id="project-development-process" class="level2">
+<h2 class="anchored" data-anchor-id="project-development-process">Project Development Process</h2>
+<p>At the beginning of the project, our goal was to create an application that could help people use the food they already had and make meal planning easier.</p>
+<p>During development, we explored using a MySQL database called SmartPantry. We worked on setting it up, but our final application ended up getting recipes directly from the Spoonacular API instead. This allowed us to pull each recipe with the images, instructions, and information without having to store the data of each search.</p>
+<p>We built the application with three main pages: Preferences, Meal Plan, and Shopping List. One of our biggest challenges was getting all the different parts of the program to work together. We had to connect the recipe API, the Java code, and the optimization model so that the meal plan would follow the user’s preferences and nutrition goals.</p>
+<p>We also worked on making the shopping list easier to use by combining duplicate ingredients and adjusting ingredient amounts based on the number of people. As the project developed, our original idea changed into a meal planning application that could create a full week of meals.</p>
+</section>
+<section id="key-features-highlights" class="level2">
+<h2 class="anchored" data-anchor-id="key-features-highlights">Key Features &amp; Highlights</h2>
+<section id="recipe-search" class="level3">
+<h3 class="anchored" data-anchor-id="recipe-search">Recipe Search</h3>
+<p>The application uses the Spoonacular API to find recipes based on the user’s selected preferences, diet, and food intolerances.</p>
+</section>
+<section id="seven-day-meal-plan" class="level3">
+<h3 class="anchored" data-anchor-id="seven-day-meal-plan">Seven-Day Meal Plan</h3>
+<p>One of the main features is the ability to create a meal plan for seven days. The optimizer selects meals while considering calorie and protein goals. It also tries to avoid repeating the same recipes to avoid having the same meal for both lunch and dinner or even multiple times a week.</p>
+</section>
+<section id="swapping-meals" class="level3">
+<h3 class="anchored" data-anchor-id="swapping-meals">Swapping Meals</h3>
+<p>Users can swap meals in their plan if they want something different. This gives them more flexibility instead of having to use the exact plan that was first created. If they choose to swap a meal, they will see that recipes are sorted by health score. Totals in red would put the day outside of their preferred calorie or protein limits if they choose that recipe to swap.</p>
+</section>
+<section id="shopping-list" class="level3">
+<h3 class="anchored" data-anchor-id="shopping-list">Shopping List</h3>
+<p>The application creates a shopping list from the selected meals. It combines duplicate ingredients, adjusts amounts based on the number of people, and lets users check off ingredients they already have so they don’t buy any unnecessary ingredients.</p>
+</section>
+<section id="three-main-pages" class="level3">
+<h3 class="anchored" data-anchor-id="three-main-pages">Three Main Pages</h3>
+<p>The application has three main pages:</p>
+<ul>
+<li>Preferences: Users enter their food preferences and nutrition goals.</li>
+<li>Meal Plan: Users view their generated weekly meal plan.</li>
+<li>Shopping List: Users see the ingredients needed for their meals.</li>
+</ul>
+</section>
+</section>
+<section id="individual-reflection" class="level2">
+<h2 class="anchored" data-anchor-id="individual-reflection">Individual Reflection</h2>
+<p>Working on What’s in My Fridge? broadened my understanding of what happens behind the scenes of real-world applications. Previously, most of the data I had worked with came from files, so this project took a very different approach by using an API as our data source. Learning how APIs work and exploring their different possibilities was really interesting to me.</p>
+<p>During development, my team explored the possibility of storing data using a database called SmartPantry. Through this process, I learned how the database would organize and store information, and I created our initial Vaadin pages around that setup. However, as we worked through the constraints for our optimization model, we realized we did not need as many searches as we had originally expected. We decided it would be more efficient to run the API directly rather than rely on stored search queries. As we finalized the optimization model, I went through the Vaadin pages line by line, testing different searches to identify any issues with the search queries or outputs. This helped me realize how important it is to think about how someone will actually use an application and how each page connects to the rest of the program in a way that makes navigation easy to understand. This experience also gave me a better foundation for working on our initial user guide and making sure users would be able to follow the application.</p>
+<p>Overall, this project taught me a lot about teamwork, problem-solving, and being flexible when things do not go as planned. Although we had to adjust our project from its original scope, I am very pleased with what our team created and the results we were able to produce. Most importantly, this project helped me better understand how to make my code more user-friendly and consider the experience of the person using what I build.</p>
 
 
 </section>
