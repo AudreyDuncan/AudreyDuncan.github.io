@@ -153,16 +153,23 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<p>##Project Summary &amp; Skills Used</p>
+<section id="project-summary-skills-used" class="level2">
+<h2 class="anchored" data-anchor-id="project-summary-skills-used">Project Summary &amp; Skills Used</h2>
 <p>For my Operations Research project, I developed an optimization model to improve how Razorback Transit allocates its buses across 13 University of Arkansas routes. The goal was to minimize passenger-weighted average estimated waiting times while ensuring every route received at least one bus.</p>
 <p>I developed a binary integer linear optimization model using CPLEX in AMPL. The model used FY26 ridership data and route cycle times, including trip and recharge times. I evaluated fleet sizes ranging from 23 to 29 buses to see how bus availability affected the optimal allocation.</p>
-<p>###Industrial Engineering Concepts:</p>
+<section id="industrial-engineering-concepts" class="level3">
+<h3 class="anchored" data-anchor-id="industrial-engineering-concepts">Industrial Engineering Concepts:</h3>
 <p>This project allowed me to apply Industrial Engineering concepts like Operations Research, integer programming, and resource allocation to a real-world problem. I also gained experience in collecting and analyzing data, building mathematical models, and identifying data limitations. Some of the most important skills I developed were problem-solving, critical thinking, and attention to detail.</p>
-<p>##Project Development Process</p>
+</section>
+</section>
+<section id="project-development-process" class="level2">
+<h2 class="anchored" data-anchor-id="project-development-process">Project Development Process</h2>
 <p>My original goal was to figure out how to best distribute Razorback Transit’s limited number of buses across its 13 routes while reducing passenger waiting times. I wanted to build a model that could use ridership and route information to determine the best allocation. My original idea was to use route distance and the distance between stops along with the cycle time.</p>
 <p>As I worked through the project, I ran into some difficulties because the stops were not evenly spaced, and the number of stops differed between outbound and inbound trips. Trying multiple ways to incorporate route distance and stops ended up being my largest roadblock. I decided to use only the full route cycle time instead because it gave me a more consistent way to estimate waiting times. Collecting and verifying the data was also a challenge since I had to review individual route schedules and verify the number of buses operating on each route using Passio GO!, since schedules and bus assignments can change frequently.</p>
 <p>My final project was a little different from my original idea, but I was able to develop a working optimization model that considered both ridership and route cycle times. Overall, the process taught me that developing a good model involves more than just finding a solution; it also means making sure the information and assumptions behind it make sense.</p>
-<p>##Key Features and Highlights</p>
+</section>
+<section id="key-features-and-highlights" class="level2">
+<h2 class="anchored" data-anchor-id="key-features-and-highlights">Key Features and Highlights</h2>
 <p>One of the main features of my project was the objective function, which minimized passenger-weighted average waiting time across all 13 routes. I used binary decision variables in AMPL to allow the model to choose how many buses should be assigned to each route while following the fleet size and route allocation constraints.</p>
 <p>I also created allocation tables for both the September ridership data and the August–April average ridership data. These show how the model distributed buses across the 13 routes for different fleet sizes. Comparing the two models allowed me to see how different ridership patterns affected the recommended bus allocations.</p>
 <p>Another result I was proud of was the comparison of average waiting times as the available fleet increased from 23 to 29 buses. The graph shows that estimated average waiting times decreased as more buses were available. This helped demonstrate how the model could be used to evaluate the effect of adding buses to the system.</p>
@@ -184,6 +191,7 @@ ul.task-list li input[type="checkbox"] {
 <figcaption>Waiting-time comparison graph.</figcaption>
 </figure>
 </div>
+</section>
 <section id="reflection" class="level2">
 <h2 class="anchored" data-anchor-id="reflection">Reflection</h2>
 <p>This project taught me that there is a lot more to building an optimization model than just writing the equations. I learned how important it is to have accurate data, understand the problem, and figure out which factors actually make sense to include in the model. Some of my original ideas did not work out like I expected, but that helped me learn how to adjust my approach and find a better way to solve the problem.</p>
