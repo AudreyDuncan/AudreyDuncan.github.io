@@ -7,6 +7,27 @@
     "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
   },
   {
+    "objectID": "posts/or/bus_allocation.html",
+    "href": "posts/or/bus_allocation.html",
+    "title": "Optimizing Razorback Transit: A Bus Allocation Model",
+    "section": "",
+    "text": "##Project Summary & Skills Used\nFor my Operations Research project, I developed an optimization model to improve how Razorback Transit allocates its buses across 13 University of Arkansas routes. The goal was to minimize passenger-weighted average estimated waiting times while ensuring every route received at least one bus.\nI developed a binary integer linear optimization model using CPLEX in AMPL. The model used FY26 ridership data and route cycle times, including trip and recharge times. I evaluated fleet sizes ranging from 23 to 29 buses to see how bus availability affected the optimal allocation.\n###Industrial Engineering Concepts:\nThis project allowed me to apply Industrial Engineering concepts like Operations Research, integer programming, and resource allocation to a real-world problem. I also gained experience in collecting and analyzing data, building mathematical models, and identifying data limitations. Some of the most important skills I developed were problem-solving, critical thinking, and attention to detail.\n##Project Development Process\nMy original goal was to figure out how to best distribute Razorback Transit’s limited number of buses across its 13 routes while reducing passenger waiting times. I wanted to build a model that could use ridership and route information to determine the best allocation. My original idea was to use route distance and the distance between stops along with the cycle time.\nAs I worked through the project, I ran into some difficulties because the stops were not evenly spaced, and the number of stops differed between outbound and inbound trips. Trying multiple ways to incorporate route distance and stops ended up being my largest roadblock. I decided to use only the full route cycle time instead because it gave me a more consistent way to estimate waiting times. Collecting and verifying the data was also a challenge since I had to review individual route schedules and verify the number of buses operating on each route using Passio GO!, since schedules and bus assignments can change frequently.\nMy final project was a little different from my original idea, but I was able to develop a working optimization model that considered both ridership and route cycle times. Overall, the process taught me that developing a good model involves more than just finding a solution; it also means making sure the information and assumptions behind it make sense.\n##Key Features and Highlights\nOne of the main features of my project was the objective function, which minimized passenger-weighted average waiting time across all 13 routes. I used binary decision variables in AMPL to allow the model to choose how many buses should be assigned to each route while following the fleet size and route allocation constraints.\nI also created allocation tables for both the September ridership data and the August–April average ridership data. These show how the model distributed buses across the 13 routes for different fleet sizes. Comparing the two models allowed me to see how different ridership patterns affected the recommended bus allocations.\nAnother result I was proud of was the comparison of average waiting times as the available fleet increased from 23 to 29 buses. The graph shows that estimated average waiting times decreased as more buses were available. This helped demonstrate how the model could be used to evaluate the effect of adding buses to the system."
+  },
+  {
+    "objectID": "posts/or/bus_allocation.html#reflection",
+    "href": "posts/or/bus_allocation.html#reflection",
+    "title": "Optimizing Razorback Transit: A Bus Allocation Model",
+    "section": "Reflection",
+    "text": "Reflection\nThis project taught me that there is a lot more to building an optimization model than just writing the equations. I learned how important it is to have accurate data, understand the problem, and figure out which factors actually make sense to include in the model. Some of my original ideas did not work out like I expected, but that helped me learn how to adjust my approach and find a better way to solve the problem.\nI am most proud of being able to take an idea and turn it into a working optimization model using real-world data. I also feel much more comfortable using AMPL and CPLEX and understanding how the objective function and constraints work together to produce a solution. I learned that even small changes to the data or assumptions can affect the results, so it is important to understand what the model is actually doing.\nOverall, this project made me more confident in my ability to take on an unfamiliar problem, find the information I need, and work through challenges along the way. I also have a better understanding of how the concepts we learn in class can be applied to actual problems. I feel like I have grown in my ability to think through a problem and figure out how to turn it into something that can be modeled and solved."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
     "objectID": "posts/cm2/whats-in-my-fridge.html",
     "href": "posts/cm2/whats-in-my-fridge.html",
     "title": "Whats in My Fridge?",
@@ -70,13 +91,6 @@
     "text": "Individual Reflection\nWorking on What’s in My Fridge? broadened my understanding of what happens behind the scenes of real-world applications. Previously, most of the data I had worked with came from files, so this project took a very different approach by using an API as our data source. Learning how APIs work and exploring their different possibilities was really interesting to me.\nDuring development, my team explored the possibility of storing data using a database called SmartPantry. Through this process, I learned how the database would organize and store information, and I created our initial Vaadin pages around that setup. However, as we worked through the constraints for our optimization model, we realized we did not need as many searches as we had originally expected. We decided it would be more efficient to run the API directly rather than rely on stored search queries. As we finalized the optimization model, I went through the Vaadin pages line by line, testing different searches to identify any issues with the search queries or outputs. This helped me realize how important it is to think about how someone will actually use an application and how each page connects to the rest of the program in a way that makes navigation easy to understand. This experience also gave me a better foundation for working on our initial user guide and making sure users would be able to follow the application.\nOverall, this project taught me a lot about teamwork, problem-solving, and being flexible when things do not go as planned. Although we had to adjust our project from its original scope, I am very pleased with what our team created and the results we were able to produce. Most importantly, this project helped me better understand how to make my code more user-friendly and consider the experience of the person using what I build."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this blog"
-  },
-  {
     "objectID": "posts/post-with-code/index.html",
     "href": "posts/post-with-code/index.html",
     "title": "Post With Code",
@@ -88,6 +102,6 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "Welcome To My Blog\n\n\n\n\n\n\nTristan O’Malley\n\n\nDec 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhats in My Fridge?\n\n\n\n\n\n\nAudrey Duncan, Claire Thompson, Faizah Majid\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nHarlow Malloc\n\n\nDec 8, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "Welcome To My Blog\n\n\n\n\n\n\nTristan O’Malley\n\n\nDec 5, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhats in My Fridge?\n\n\n\n\n\n\nAudrey Duncan, Claire Thompson, Faizah Majid\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\n\n\n\nHarlow Malloc\n\n\nDec 8, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nOptimizing Razorback Transit: A Bus Allocation Model\n\n\n\n\n\n\nAudrey Duncan\n\n\nDec 11, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]

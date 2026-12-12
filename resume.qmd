@@ -2,7 +2,8 @@
 title: "Resume"
 ---
 
-<iframe width="800" height="1000"
-src="Audrey Duncan Resume.pdf">
+<iframe width="800" height="1000" src="Audrey Duncan Resume.pdf">
+
 </iframe>
----
+
+------------------------------------------------------------------------
