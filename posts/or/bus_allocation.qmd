@@ -6,18 +6,18 @@ date: "2026-12-11"
 image: "bus.png"
 ---
 
-##Project Summary & Skills Used 
+## Project Summary & Skills Used 
 
 For my Operations Research project, I developed an optimization model to improve how Razorback Transit allocates its buses across 13 University of Arkansas routes. The goal was to minimize passenger-weighted average estimated waiting times while ensuring every route received at least one bus.
 
 I developed a binary integer linear optimization model using CPLEX in AMPL. The model used FY26 ridership data and route cycle times, including trip and recharge times. I evaluated fleet sizes ranging from 23 to 29 buses to see how bus availability affected the optimal allocation.
 
-###Industrial Engineering Concepts:
+### Industrial Engineering Concepts:
 
 This project allowed me to apply Industrial Engineering concepts like Operations Research, integer programming, and resource allocation to a real-world problem. I also gained experience in collecting and analyzing data, building mathematical models, and identifying data limitations. Some of the most important skills I developed were problem-solving, critical thinking, and attention to detail.
 
 
-##Project Development Process
+## Project Development Process
 
 My original goal was to figure out how to best distribute Razorback Transit's limited number of buses across its 13 routes while reducing passenger waiting times. I wanted to build a model that could use ridership and route information to determine the best allocation. My original idea was to use route distance and the distance between stops along with the cycle time.
 
@@ -26,7 +26,7 @@ As I worked through the project, I ran into some difficulties because the stops 
 My final project was a little different from my original idea, but I was able to develop a working optimization model that considered both ridership and route cycle times. Overall, the process taught me that developing a good model involves more than just finding a solution; it also means making sure the information and assumptions behind it make sense.
 
 
-##Key Features and Highlights
+## Key Features and Highlights
 
 One of the main features of my project was the objective function, which minimized passenger-weighted average waiting time across all 13 routes. I used binary decision variables in AMPL to allow the model to choose how many buses should be assigned to each route while following the fleet size and route allocation constraints.
 
