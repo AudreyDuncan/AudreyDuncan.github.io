@@ -4,6 +4,7 @@ title: "Optimizing Razorback Transit: A Bus Allocation Model"
 author: "Audrey Duncan"
 date: "2026-12-11"
 image: "bus.png"
+description: "An operations research project optimizing bus allocation across 13 Razorback Transit routes."
 ---
 ## Project Summary & Skills Used 
 
